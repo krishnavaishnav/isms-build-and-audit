@@ -1,0 +1,7 @@
+supplier,service,last_review,security_terms_in_contract,exit_plan
+S-01,Cloud hosting,2026-05-12,yes,yes
+S-02,Identity and sign-in,2026-03-24,yes,yes
+S-03,Monitoring and alerts,2026-02-10,yes,yes
+S-04,Document storage,2026-06-30,yes,yes
+S-05,Support desk,2025-12-09,yes,yes
+S-06,Email delivery,2026-04-21,yes,yes

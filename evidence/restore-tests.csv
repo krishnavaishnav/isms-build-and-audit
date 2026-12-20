@@ -1,0 +1,17 @@
+system,quarter,restore_tested,result
+Customer database,2025-Q4,yes,Restored within target
+Customer database,2026-Q1,yes,Restored within target
+Customer database,2026-Q2,yes,Restored within target
+Customer database,2026-Q3,yes,Restored within target
+Source control,2025-Q4,yes,Restored within target
+Source control,2026-Q1,yes,Restored within target
+Source control,2026-Q2,yes,Restored within target
+Source control,2026-Q3,yes,Restored within target
+Identity directory,2025-Q4,yes,Restored within target
+Identity directory,2026-Q1,no,No record found
+Identity directory,2026-Q2,yes,Restored within target
+Identity directory,2026-Q3,yes,Restored within target
+Document store,2025-Q4,no,No record found
+Document store,2026-Q1,no,No record found
+Document store,2026-Q2,no,No record found
+Document store,2026-Q3,no,No record found

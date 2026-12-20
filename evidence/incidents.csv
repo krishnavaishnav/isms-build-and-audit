@@ -1,0 +1,10 @@
+incident,detected_at,summary,bank_customer_affected,notice_limit_hours,customer_told_at
+INC-01,2025-10-14 10:05,Laptop lost on a train and wiped the same day,no,,
+INC-02,2025-11-06 15:30,Phishing message reported by three people,no,,
+INC-03,2025-11-27 08:15,Test system stopped by a full disk,no,,
+INC-04,2025-12-03 09:20,Matching results delayed for two banks,yes,4,2025-12-03 12:05
+INC-05,2026-01-22 11:45,Expired certificate on an internal tool,no,,
+INC-06,2026-03-09 14:10,Supplier outage with no customer effect,no,,
+INC-07,2026-04-14 22:10,Payment files for one bank processed twice,yes,4,2026-04-15 17:25
+INC-08,2026-06-18 09:00,Unusual sign-in blocked and investigated,no,,
+INC-09,2026-08-21 13:40,One bank could not upload files for 50 minutes,yes,4,2026-08-21 15:10
